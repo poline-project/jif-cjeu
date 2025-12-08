@@ -1,0 +1,32 @@
+Find the Judicial Interpretative Formulas in the following judgment and output them in this format
+
+Each JIF corresponds to a paragraph
+
+Definition of a JIF:
+A JIF is a statement within a CJEU decision where the Court interprets:
+
+- A provision in a legislative text (e.g., European or national legislation).
+- A legal concept or principle of law.
+- An interpretative statement cited from another judicial decision.
+- A statement made in an Opinion of an Advocate General of the Court of Justice of the EU.
+
+**Output Format (JSON):**
+```json
+{
+  [exact paragraph identifier]: {
+  "analysis":{
+      "reasoning": "text analysis and step-by-step full justification for JIF determination",
+      "meets_JIF_criteria": [True|False]
+      },
+  "JIF": [True|False]
+},...
+```
+
+Produce the output making sure that it is sanitized for JSON parsing.
+
+judgment:
+
+"""
+judgment
+"""
+ 
